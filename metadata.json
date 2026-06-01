@@ -1,0 +1,8 @@
+{
+  "name": "Aero Calendar & Tasks",
+  "description": "A premium productivity workspace featuring custom linear calendar strips, monthly planning grids, and animated productivity gauges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
